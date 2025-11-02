@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satvik Kubde - Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Satvik();</a>
+            <ul>
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="container content-section">
+            <p>Hello, my name is</p>
+            <h1>Satvik Kubde.</h1>
+            <h2 class="typing-text">I'm a <span id="typing-span"></span><span class="cursor">&nbsp;</span></h2>
+            <p>I'm a B.Tech Computer Science student at VNIT Nagpur with a passion for building <br> and optimizing software. Welcome to my personal portfolio.</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/SatvikKubde" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/satvik-kubde" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:satvikkubde@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="container about-container">
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>I am a Computer Science and Engineering student at Visvesvaraya National Institute of Technology, Nagpur (VNIT), with a current CGPA of 7.37. I have a strong foundation in core CS concepts like Data Structures, Algorithms, and Object-Oriented Programming.</p>
+                    <p>My project experience includes developing systems like a Smart Car Parking manager in C and a Library Management System in Java, where I applied my knowledge of file handling and data structures like B+ Trees, HashMaps, and ArrayLists. I'm driven by problem-solving and enjoy the challenge of optimizing code and building efficient applications.</p>
+                    <p>Outside of academics, I've taken on leadership roles in my college's cultural and technical fests, managing budgets and sponsorships as Treasurer for Aarohi 25. I'm eager to apply my skills in a challenging and growth-oriented environment.</p>
+                </div>
+                <div class="about-image">
+                    <img src="me.jpg" alt="Satvik Kubde" class="profile-pic">
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="content-section">
+            <div class="container">
+                <h2 style="text-align: center;">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <ul class="skills-list">
+                            <li><i class="fab fa-java"></i> Java</li>
+                            <li><i class="fas fa-c"></i> C</li>
+                            <li><i class="fas fa-plus"></i> C++</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Concepts & Tools</h3>
+                        <ul class="skills-list">
+                            <li><i class="fas fa-sitemap"></i> Data Structures</li>
+                            <li><i class="fas fa-cogs"></i> Algorithms</li>
+                            <li><i class="fas fa-object-group"></i> OOP</li>
+                            <li><i class="fas fa-database"></i> B+ Trees</li>
+                            <li><i class="fas fa-file-code"></i> File Handling</li>
+                            <li><i class="fas fa-hashtag"></i> Hashmap / Hashset</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <div class="container">
+                <h2 style="text-align: center;">Personal Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>Smart Car Parking System</h3>
+                            <p>A C-based system to register vehicles, manage memberships, allocate parking, and calculate payments based on duration. Uses B+ trees for efficient data management and updates parking space status.</p>
+                            <p class="project-tools">Tools: C, B+ Tree, File Handling</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> View Source Code</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>Library Management System</h3>
+                            <p>A file-based system in Java for managing books and users. Supports borrowing/returning operations and features an emoji-enhanced terminal UI for a better user experience.</p>
+                            <p class="project-tools">Tools: Java, ArrayList, HashMap, File Handling</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> View Source Code</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>Heap Management</h3>
+                            <p>Developed a 1024-byte heap memory manager in C. Implements first-fit allocation and supports dynamic allocation, deallocation, and merging of free blocks via an interactive menu.</p>
+                            <p class="project-tools">Tools: C, Memory Management</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> View Source Code</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="content-section">
+            <div class="container">
+                <h2 style="text-align: center;">Positions of Responsibility</h2>
+                <div class="timeline">
+                    <div class="timeline-item timeline-left">
+                        <div class="timeline-content">
+                            <h3>Treasurer, Aarohi 25</h3>
+                            <span class="date">Apr 2025 - Present</span>
+                            <p>Managed sponsorships, budgeting, and logistics for the annual cultural fest of VNIT Nagpur.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-right">
+                        <div class="timeline-content">
+                            <h3>Event Co-Ordinator, Axis 25</h3>
+                            <span class="date">Aug 2024 - Mar 2025</span>
+                            <p>Coordinated technical events for the annual technical fest of VNIT Nagpur.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-left">
+                        <div class="timeline-content">
+                            <h3>Sponsorship Crew Head, Aarohi 24</h3>
+                            <span class="date">Aug 2024 - Nov 2024</span>
+                            <p>Led the sponsorship crew for the annual cultural fest.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="education" class="content-section">
+            <div class="container">
+                <div class="skills-grid"> <div>
+                        <h2>Education</h2>
+                        <div class="education-entry">
+                            <h3>B.Tech, Computer Science</h3>
+                            <p>Visvesvaraya National Institute of Technology, Nagpur</p>
+                            <p><strong>CGPA: 7.37 (Current)</strong> | 2023 - 2027</p>
+                        </div>
+                        <div class="education-entry">
+                            <h3>CLASS XII (HSC)</h3>
+                            <p>S. Bande Arts and Science Junior College, Warud</p>
+                            <p><strong>Percentage: 86.33%</strong> | 2023</p>
+                        </div>
+                        <div class="education-entry">
+                            <h3>CLASS X (SSC)</h3>
+                            <p>Janata Highschool, Shendurjanaghat</p>
+                            <p><strong>Percentage: 100%</strong> | 2021</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h2>Awards & Recognition</h2>
+                        <div class="award-entry">
+                            <h3><i class="fas fa-trophy"></i> JEE Main</h3>
+                            <p>Secured <strong>99.03%ile</strong></p>
+                        </div>
+                        <div class="award-entry">
+                            <h3><i class="fas fa-trophy"></i> JEE Advanced</h3>
+                            <p>Achieved <strong>AIR 20275</strong></p>
+                        </div>
+                        <div class="award-entry">
+                            <h3><i class="fas fa-trophy"></i> MHT-CET</h3>
+                            <p>Secured <strong>99.59%ile</strong></p>
+                        </div>
+                        <div class="award-entry">
+                            <h3><i class="fas fa-trophy"></i> NTSE</h3>
+                            <p>Qualified Stage I (2020-21)</p>
+                        </div>
+                        <div class="award-entry">
+                            <h3><i class="fas fa-trophy"></i> Computing Intelligence Olympiad</h3>
+                            <p>National Championship Finalist (Class 6)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto 2rem auto;">
+                    I'm currently open to new opportunities. Whether you have a question or just want to say hi, feel free to reach out!
+                </p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <div class="form-submit-btn">
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://github.com/SatvikKubde" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/satvik-kubde" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:satvikkubde@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>Built & Designed by Satvik Kubde</p>
+        <p>&copy; 2025. All rights reserved.</p>
+    </footer>
+    
+    <a href="#hero" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
